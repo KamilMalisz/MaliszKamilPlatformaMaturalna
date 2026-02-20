@@ -1,0 +1,42 @@
+version: '3.8'
+
+services:
+  mysql:
+    image: mysql:8.0
+    container_name: domaturkii_mysql
+    restart: always
+    environment:
+      MYSQL_DATABASE: domaturkii
+      MYSQL_USER: app_user
+      MYSQL_PASSWORD: app_password
+      MYSQL_ROOT_PASSWORD: root_password
+    ports:
+      - "3306:3306"
+    volumes:
+      - mysql_data:/var/lib/mysql
+      - ./mysql/init.sql:/docker-entrypoint-initdb.d/init.sql
+    networks:
+      - domaturkii_network
+
+  phpmyadmin:
+    image: phpmyadmin/phpmyadmin
+    container_name: domaturkii_phpmyadmin
+    restart: always
+    ports:
+      - "8080:80"
+    environment:
+      PMA_HOST: mysql
+      PMA_PORT: 3306
+      PMA_USER: app_user
+      PMA_PASSWORD: app_password
+    depends_on:
+      - mysql
+    networks:
+      - domaturkii_network
+
+volumes:
+  mysql_data:
+
+networks:
+  domaturkii_network:
+    driver: bridge

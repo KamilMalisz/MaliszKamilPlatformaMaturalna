@@ -1,0 +1,29 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -m pip install:*)",
+      "Bash(django-admin startproject:*)",
+      "Bash(python manage.py startapp:*)",
+      "Bash(python manage.py:*)",
+      "Bash(npx create-react-app:*)",
+      "Bash(npm install:*)",
+      "Bash(docker-compose up:*)",
+      "Bash(npm start)",
+      "Bash(python:*)",
+      "Bash(curl:*)",
+      "Bash(npm run build:*)",
+      "Bash(netstat:*)",
+      "Bash(findstr:*)",
+      "Bash(npx tsc:*)",
+      "Bash(dir \"C:\\Users\\kamil\\Documents\\repo\\doMaturkii\\backend\\media\\courses\" /s)",
+      "Bash(taskkill:*)",
+      "Bash(set PORT=3001)",
+      "Bash(tasklist)",
+      "Bash(sed:*)",
+      "Bash(set PORT=3002)",
+      "Bash(set PORT=3003)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

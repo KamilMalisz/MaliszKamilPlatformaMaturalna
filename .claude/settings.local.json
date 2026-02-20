@@ -1,0 +1,34 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(docker-compose up:*)",
+      "Bash(npm start)",
+      "Bash(python manage.py:*)",
+      "Bash(dir:*)",
+      "Bash(netstat:*)",
+      "Bash(findstr:*)",
+      "Bash(taskkill:*)",
+      "Bash(npm install:*)",
+      "Bash(cat:*)",
+      "Bash(if exist node_modules.cache rmdir /s /q node_modules.cache)",
+      "Bash(timeout /t 10 /nobreak)",
+      "Bash(nul)",
+      "Bash(pkill:*)",
+      "Bash(powershell:*)",
+      "Bash(exit /b 0)",
+      "Bash(timeout 15 bash:*)",
+      "Bash(timeout 20 bash:*)",
+      "Bash(timeout 10 bash:*)",
+      "Bash(pip freeze:*)",
+      "Bash(node --version:*)",
+      "Bash(docker --version:*)",
+      "Bash(timeout 5 bash:*)",
+      "Bash(python:*)",
+      "Bash(timeout:*)",
+      "Bash(curl:*)",
+      "Bash(if not exist \"c:\\\\Users\\\\kamil\\\\Documents\\\\repo\\\\doMaturkii\\\\frontend\\\\public\\\\images\\\\motivation\" mkdir \"c:\\\\Users\\\\kamil\\\\Documents\\\\repo\\\\doMaturkii\\\\frontend\\\\public\\\\images\\\\motivation\")"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
